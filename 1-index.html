@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'">
+<title>Vault AI — Password Manager</title>
+<meta name="description" content="A zero-knowledge password vault that runs entirely on your device: AES-256-GCM encryption, password generator, security check, English and Arabic, works offline.">
+<meta name="theme-color" content="#080b11">
+<meta name="color-scheme" content="dark light">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Vault AI">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="app" id="app"></div>
+<div id="sheet-host"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px;font-family:system-ui">Vault AI needs JavaScript to encrypt and decrypt your vault. Please enable it.</p></noscript>
+<script src="./i18n.js"></script>
+<script src="./crypto.js"></script>
+<script src="./ui.js"></script>
+<script src="./views.js"></script>
+<script src="./views2.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
